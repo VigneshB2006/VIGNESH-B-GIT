@@ -23,7 +23,7 @@
 
 ### 🚀 About Me
 
-- 🎓 2nd Year B.Tech, **Artificial Intelligence & Data Science** — KIT, Coimbatore (2024–2028)
+- 🎓 3nd Year B.Tech, **Artificial Intelligence & Data Science** — KIT, Coimbatore (2024–2028)
 - 💼 Full Stack Development Intern @ **Cognifyz Technologies**
 - 🌱 Exploring Machine Learning, Full Stack Development, and AI-powered applications
 - 🏆 Solved **550+ problems** across LeetCode & CodeChef
