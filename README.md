@@ -118,7 +118,9 @@ Full-stack app for campus room booking & administrator control.
 
 <div align="center">
 <img src="https://leetcard.jacoblin.cool/Vignesh-B-LC?theme=dark&font=Baloo%202&ext=heatmap" alt="LeetCode Stats" width="48%"/>
-<img src="https://codechef-readme-stats.vercel.app/api/card?username=vignesh_7799&theme=nord" alt="CodeChef Stats" width="48%"/>
+<img src="https://img.shields.io/badge/CodeChef-Rating%201235-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef Rating"/>
+<br/>
+<img src="https://img.shields.io/badge/CodeChef-2%E2%98%85%20%7C%20300%2B%20Solved-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef Stats"/>
 </div>
 
 ---
@@ -128,7 +130,7 @@ Full-stack app for campus room booking & administrator control.
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=VIGNESH-B-GIT&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="Vignesh's GitHub Stats" width="48%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=VIGNESH-B-GIT&theme=radical&hide_border=true" alt="Vignesh's GitHub Streak" width="48%"/>
+<img src="https://streak-stats.demolab.com/?user=VIGNESH-B-GIT&theme=radical&hide_border=true" alt="Vignesh's GitHub Streak" width="48%"/>
 
 <br/>
 
