@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:8B5CF6&height=220&section=header&text=Vignesh%20B&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Data%20Science%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=20" width="100%"/>
 
 <!-- Profile Photo -->
-<img src="https://raw.githubusercontent.com/VIGNESH-B-GIT/VIGNESH-B-GIT/main/profile.png" width="150" height="150" style="border-radius:50%;border:4px solid #8B5CF6;object-fit:cover;" alt="Vignesh B"/>
+<img src="https://github.com/user-attachments/assets/f1c26063-68b0-4f36-bb78-8a1284361166" width="150" height="150" style="border-radius:50%;border:4px solid #8B5CF6;object-fit:cover;" alt="Vignesh B"/>
 
 <br/><br/>
 
@@ -23,7 +23,7 @@
 
 ### 🚀 About Me
 
-- 🎓 3nd Year B.Tech, **Artificial Intelligence & Data Science** — KIT, Coimbatore (2024–2028)
+- 🎓 2nd Year B.Tech, **Artificial Intelligence & Data Science** — KIT, Coimbatore (2024–2028)
 - 💼 Full Stack Development Intern @ **Cognifyz Technologies**
 - 🌱 Exploring Machine Learning, Full Stack Development, and AI-powered applications
 - 🏆 Solved **550+ problems** across LeetCode & CodeChef
