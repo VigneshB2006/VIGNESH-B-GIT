@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:8B5CF6&height=220&section=header&text=Vignesh%20B&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Data%20Science%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=20" width="100%"/>
 
 <!-- Profile Photo -->
-<img src="https://github.com/user-attachments/assets/f1c26063-68b0-4f36-bb78-8a1284361166" width="150" height="150" style="border-radius:50%;border:4px solid #8B5CF6;object-fit:cover;" alt="Vignesh B"/>
+<img src="https://github.com/user-attachments/assets/f1c26063-68b0-4f36-bb78-8a1284361166" width="200" height="200" style="border-radius:50%;border:4px solid #8B5CF6;object-fit:cover;" alt="Vignesh B"/>
 
 <br/><br/>
 
@@ -121,25 +121,6 @@ Full-stack app for campus room booking & administrator control.
 <img src="https://img.shields.io/badge/CodeChef-Rating%201235-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef Rating"/>
 <br/>
 <img src="https://img.shields.io/badge/CodeChef-2%E2%98%85%20%7C%20300%2B%20Solved-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef Stats"/>
-</div>
-
----
-
-### 📈 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=VIGNESH-B-GIT&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="Vignesh's GitHub Stats" width="48%"/>
-<img src="https://streak-stats.demolab.com/?user=VIGNESH-B-GIT&theme=radical&hide_border=true" alt="Vignesh's GitHub Streak" width="48%"/>
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VIGNESH-B-GIT&layout=compact&theme=radical&hide_border=true" alt="Top Languages" width="48%"/>
-
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=VIGNESH-B-GIT&theme=radical&no-frame=true&row=1&column=6" alt="GitHub Trophies"/>
-
 </div>
 
 ---
