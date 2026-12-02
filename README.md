@@ -1,255 +1,211 @@
 
+<!-- ===================== ANIMATED HEADER ===================== -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0F172A&height=170&section=header&text=VIGNESH%20B&fontSize=55&fontColor=FFFFFF&fontAlignY=40&desc=SOFTWARE%20DEVELOPER%20%7C%20AI%20%26%20FULL%20STACK&descSize=17&descAlignY=65" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:6C63FF&height=220&section=header&text=Vignesh%20B&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20Data%20Science%20Student%20%7C%20Full%20Stack%20Developer&descAlignY=60&descSize=17" width="100%" />
 
-# Vignesh B.
-
-### Software Developer | Artificial Intelligence | Full Stack Development
-
-Building scalable applications and exploring intelligent software solutions.
-
-<br/>
-
-<a href="https://github.com/VIGNESH-B-GIT">
-<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<img src="https://komarev.com/ghpvc/?username=VIGNESH-B-GIT&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=8B9CFF&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+%26+Data+Science;Full+Stack+Development;Building+Practical+Technology+Solutions;Always+Learning+%7C+Always+Building" alt="Typing SVG" />
 
 </div>
 
 ---
 
-## Professional Summary
+<!-- ===================== ABOUT ME ===================== -->
 
-Artificial Intelligence and Data Science student passionate about software engineering, full-stack application development and AI-powered solutions.
+## 👨‍💻 About Me
 
-Focused on developing practical applications, designing backend systems, integrating databases and solving real-world problems through technology.
+Hello! I'm **Vignesh B**, an undergraduate student pursuing **B.Tech in Artificial Intelligence and Data Science** at **KIT – Kalaignarkarunanidhi Institute of Technology, Coimbatore**.
+
+I'm passionate about software development, artificial intelligence, and building practical applications that solve real-world problems.
 
 - 🎓 B.Tech – Artificial Intelligence and Data Science
-- 💻 Full Stack Development
-- 🤖 Artificial Intelligence and Machine Learning
-- 🧩 Data Structures and Algorithms
-- 🚀 Building real-world software projects
+- 💻 Interested in Full Stack Development and AI
+- 🚀 Building real-world web applications
+- 🧠 Exploring Data Structures, Machine Learning and NLP
+- 🌱 Continuously improving my development skills
 - 🎯 Aspiring Software Developer
 
 ---
 
-## Technology Stack
+## 🛠️ Technical Skills
 
-**Languages**
+### Programming Languages
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,c,js,ts" />
+</p>
 
-**Frontend**
+### Web Development
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,express" />
+</p>
 
-**Backend and Database**
+### Database & Tools
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,prisma,git,github,vscode" />
+</p>
 
-**Tools**
+### AI & Data Science
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge&logo=scikitlearn&logoColor=orange" />
+<img src="https://img.shields.io/badge/Artificial%20Intelligence-6C63FF?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/NLP-008080?style=for-the-badge&logo=googletranslate&logoColor=white" />
+</p>
 
 ---
 
-# Featured Projects
+## 🚀 Featured Projects
+
+### 1. RoadsideAAA – Roadside Vehicle Assistance Platform
+
+A web-based platform designed to connect customers with nearby mechanics for roadside vehicle assistance.
+
+**Key Features**
+- Customer, mechanic and admin roles
+- Emergency roadside assistance booking
+- Nearby mechanic assistance
+- Distance-based estimated pricing
+- Mechanic order acceptance and rejection
+- Service status updates and tracking
+
+**Technology Stack:** Next.js, TypeScript, Node.js, Express.js, MongoDB, Socket.IO
+
+🔗 [View Repository](https://github.com/VIGNESH-B-GIT/RoadsideAAA)
+
+---
+
+### 2. LegalMind – AI-Powered Legal Assistant
+
+An AI-based legal assistance project designed to help users explore legal information and find relevant answers from legal documents.
+
+**Key Features**
+- Legal question-answering concept
+- Legal document and PDF processing
+- Retrieval-Augmented Generation (RAG) approach
+- Semantic search using vector embeddings
+- ChromaDB-based document retrieval
+
+**Technology Stack:** Python, RAG, ChromaDB, NLP, AI
+
+🔗 [View Repository](https://github.com/VIGNESH-B-GIT/LegalMind)
+
+---
+
+### 3. Campus Room Management System
+
+A campus-oriented application concept for organizing and managing room information and room-related requests.
+
+**Key Features**
+- Room information management
+- Room availability tracking
+- Organized room management workflow
+- Simplified access to room details
+
+**Technology Stack:** Add the technologies used in your project here.
+
+🔗 [View Repository](https://github.com/VIGNESH-B-GIT/Campus-Room-Management-System)
+
+---
+
+## 📊 GitHub Statistics
 
 <div align="center">
 
-### Selected Software Development Projects
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=VIGNESH-B-GIT&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VIGNESH-B-GIT&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=VIGNESH-B-GIT&theme=tokyonight&hide_border=true" />
 
 </div>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+---
 
-<h3>🚗 RoadsideAAA</h3>
+## 🏆 GitHub Trophies
 
-**Roadside Vehicle Assistance Platform**
+<div align="center">
 
-A full-stack application connecting vehicle owners with nearby mechanics for emergency roadside services.
+<img src="https://github-profile-trophy.vercel.app/?username=VIGNESH-B-GIT&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1" />
 
-**Core Features**
-- Customer and mechanic dashboards
-- Emergency assistance booking
-- Distance-based pricing
-- Mechanic order management
-- Accept and reject requests
-- Service tracking and status updates
-- Admin management
-
-**Technologies**
-
-`Next.js` `TypeScript` `Node.js` `Express` `MongoDB` `Socket.IO`
-
-<br/>
-
-<a href="https://github.com/VIGNESH-B-GIT/RoadsideAAA">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>⚖️ LegalMind</h3>
-
-**AI-Powered Legal Assistance Platform**
-
-An AI-based application designed to help users understand legal information through intelligent question answering and document retrieval.
-
-**Core Features**
-- AI-powered legal question answering
-- Legal document processing
-- Retrieval-Augmented Generation
-- Semantic search
-- Vector-based document retrieval
-- ChromaDB integration
-
-**Technologies**
-
-`Python` `RAG` `ChromaDB` `AI` `NLP`
-
-<br/>
-
-<a href="https://github.com/VIGNESH-B-GIT/LegalMind">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<h3>🏫 Campus Room Management System</h3>
-
-**Campus Room Management Application**
-
-A software application designed to simplify room management and booking operations within an educational institution.
-
-**Core Features**
-- Room information management
-- Room booking management
-- Availability tracking
-- Organized administration
-- Booking workflow management
-
-**Technologies**
-
-Add the actual technologies used in this project.
-
-<br/>
-
-<a href="https://github.com/VIGNESH-B-GIT/Campus-Room-Management-System">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>💡 Development Interests</h3>
-
-**Areas of Technical Interest**
-
-- Full Stack Application Development
-- AI and Machine Learning
-- Backend Engineering
-- Database Design
-- Problem Solving
-- Software Architecture
-
-<br/>
-
-**Currently improving**
-
-`DSA` `Python` `TypeScript` `AI` `System Design`
-
-</td>
-</tr>
-</table>
+</div>
 
 ---
 
-## Problem Solving
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=VIGNESH-B-GIT&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+
+</div>
+
+---
+
+## 💻 Competitive Programming
 
 <div align="center">
 
 <a href="https://leetcode.com/">
-<img src="https://img.shields.io/badge/LeetCode-250%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
 </a>
 
 <a href="https://www.codechef.com/">
-<img src="https://img.shields.io/badge/CodeChef-300%2B%20Solved-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
+<img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" />
 </a>
 
 </div>
 
-- LeetCode: 250+ problems solved.
-- CodeChef: 300+ problems solved.
-- Consistently practicing programming and algorithmic problem solving.
+- Practicing Data Structures and Algorithms
+- Solving coding problems to improve logical thinking
+- Improving problem-solving and programming skills
 
 ---
 
-## Certifications
+## 📜 Certifications & Learning
 
-- Cisco – Introduction to Cybersecurity
-- Cisco – Introduction to Data Science
-- Cisco – Apply AI: Customer Reviews
-- Cisco – Introduction to Modern AI
-- Cisco – Operating Systems Basics
-- Python Essentials 1 & 2
-
----
-
-## GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=VIGNESH-B-GIT&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VIGNESH-B-GIT&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<br/><br/>
-
-<img width="90%" src="https://streak-stats.demolab.com?user=VIGNESH-B-GIT&theme=tokyonight&hide_border=true"/>
-
-</div>
+- Python Essentials 1
+- Python Essentials 2
+- Introduction to Cybersecurity
+- Introduction to Data Science
+- Introduction to Modern AI
+- Operating Systems Basics
+- Apply AI: Customer Reviews
 
 ---
 
-## Connect
+## 🌱 Currently Learning
+
+- Data Structures and Algorithms
+- Advanced Python Programming
+- Machine Learning
+- Natural Language Processing
+- Full Stack Web Development
+- Database Management Systems
+
+---
+
+## 🤝 Connect With Me
 
 <div align="center">
 
 <a href="https://github.com/VIGNESH-B-GIT">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://https://www.linkedin.com/in/vignesh-b-9b4a66393/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-<br/><br/>
-
-**Interested in software development, AI projects and collaboration opportunities.**
+<a href="mailto:kit28.24bad178@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
 </div>
 
@@ -257,6 +213,8 @@ Add the actual technologies used in this project.
 
 <div align="center">
 
-**Building technology. Solving problems. Creating impact.**
+### 💡 "Building today, innovating tomorrow."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,50:243B55,100:141E30&height=120&section=footer" width="100%" />
 
 </div>
