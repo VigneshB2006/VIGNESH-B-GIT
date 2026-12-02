@@ -28,17 +28,16 @@
 
 ### 🚀 About Me
 
-- 🎓 3rd Year (6th Semester) B.Tech, **Artificial Intelligence & Data Science** — KIT, Coimbatore (2024–2028)
+- 🎓 B.Tech, **Artificial Intelligence & Data Science** — KIT, Coimbatore (2024–2028)
 - 💼 Full Stack Development Intern @ **Cognifyz Technologies**; Web Developer training @ **Training Trains Software Technologies**
 - 🤖 Building **RAG-based and GenAI applications** alongside production-style full-stack apps
-- 🏆 Solved **550+ problems** across LeetCode & CodeChef
+- 🏆 Solved **799+ problems** across LeetCode & CodeChef
 - 📜 **11 certifications** across Cisco, Microsoft & AWS (AI, Data Science, Cloud, Cybersecurity)
 - 📈 CGPA: **8.06**
 
 ### 🔭 Currently
 
 - 🔨 Building real-time, full-stack products with **Next.js, TypeScript & Socket.IO**
-- 🧠 Deepening **RAG, vector search & LLM-powered apps**
 - 📚 Strengthening DSA and system fundamentals for internships and placements
 
 ---
