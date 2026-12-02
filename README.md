@@ -28,7 +28,7 @@
 - 🌱 Exploring Machine Learning, Full Stack Development, and AI-powered applications
 - 🏆 Solved **550+ problems** across LeetCode & CodeChef
 - 📜 Completed **6 Cisco certifications** in AI, Data Science, and Cybersecurity
-- ⚡ Fun fact: I enjoy turning ideas into working products fast — from farm-tech to legal-tech
+- ⚡ Fun fact: I enjoy turning ideas into working products fast — from roadside-tech to legal-tech
 
 ---
 
@@ -57,38 +57,66 @@
 
 <table>
 <tr>
-<td width="50%">
+<td colspan="2">
 
-**🐔 MooCluckGo**
-Smart poultry management platform for farm operations & flock health monitoring.
-- React.js frontend + real-time backend APIs
-- Inventory, feed tracking & analytics dashboards
+#### 🚗 RoadsideAAA
+**Roadside Vehicle Assistance & Mechanic Booking Platform**
 
-</td>
-<td width="50%">
+A web application that connects customers with nearby mechanics for roadside vehicle assistance.
 
-**⚖️ LegalMind**
-AI-powered legal assistant explaining Indian laws & procedures in plain language.
-- AI legal search across BNS, BNSS, IPC, CrPC, Constitution
-- Full-stack architecture with secure auth & conversational AI
+- 👥 Customer, mechanic and admin accounts
+- 🆘 Roadside assistance booking with nearby mechanic discovery
+- 📍 Distance-based estimated pricing
+- ✅ Mechanic order acceptance and rejection
+- 🔄 Real-time service status updates and tracking
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white)
+
+[![View Repository](https://img.shields.io/badge/View_Repository-RoadsideAAA-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VIGNESH-B-GIT/RoadsideAAA)
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-**📊 AI Mark Prediction System**
-ML model predicting student academic performance from historical data.
-- Python, Pandas, NumPy, Scikit-learn
-- Feature engineering & model evaluation for real-world use
+#### ⚖️ LegalMind
+**AI-Powered Legal Assistant**
+
+An AI-based legal assistance project that retrieves relevant information from legal documents to help answer legal questions.
+
+- 📄 Legal document processing
+- 🔍 PDF-based knowledge extraction
+- 🧠 Retrieval-Augmented Generation (RAG)
+- 🔎 Semantic search with vector retrieval
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![NLP](https://img.shields.io/badge/NLP-6366F1?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-8B5CF6?style=flat-square)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square)
+
+[![View Repository](https://img.shields.io/badge/View_Repository-LegalMind-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VIGNESH-B-GIT/LegalMind)
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-**🏫 Campus Room Management System**
-Full-stack app for campus room booking & administrator control.
-- Role-based access with real-time availability checks
-- Conflict detection to reduce manual booking effort
+#### 🏫 Campus Room Management System
+**Campus Room Information & Management**
+
+A project focused on organizing campus room information and simplifying room management.
+
+- 🗂️ Room information management
+- 🟢 Room availability tracking
+- 🔁 Organized room management workflow
+
+<!-- Add tech-stack badges here once you confirm the technologies used, e.g.
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) -->
+
+[![View Repository](https://img.shields.io/badge/View_Repository-Campus_Room-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VIGNESH-B-GIT/Campus-Room-Management-System)
 
 </td>
 </tr>
