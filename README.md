@@ -128,11 +128,28 @@ A campus-oriented application concept for organizing and managing room informati
 
 ---
 
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=VIGNESH-B-GIT&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180" alt="GitHub Statistics" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VIGNESH-B-GIT&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=VIGNESH-B-GIT&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+</div>
+
+---
+
 ## 🏆 GitHub Trophies
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=VIGNESH-B-GIT&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1" />
+<img src="https://github-profile-trophy.vercel.app/?username=VIGNESH-B-GIT&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" alt="GitHub Trophies" />
 
 </div>
 
@@ -142,11 +159,10 @@ A campus-oriented application concept for organizing and managing room informati
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=VIGNESH-B-GIT&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=VIGNESH-B-GIT&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph" />
 
 </div>
 
----
 
 ## 💻 Competitive Programming
 
